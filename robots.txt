@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://testxu-2016.github.io/sitemap.xml

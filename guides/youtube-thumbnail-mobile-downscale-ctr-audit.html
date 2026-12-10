@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pre-Testing YouTube Thumbnails Against Mobile Downscaling & Dark-Mode Feeds</title>
+<meta name="description" content="How responsive viewport simulation, bottom-right timestamp safe zones, and dark/light contrast checks protect first-hour video CTR." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Pre-Testing YouTube Thumbnails Against Mobile Downscaling &amp; Dark-Mode Feeds</h1>
+<p>Thumbnails crafted at full 1280x720 desktop resolution frequently lose legibility once YouTube scales them down to 168x94 sidebar cards and overlays duration badges over the bottom-right corner.</p>
+<h2>Three Pre-Launch Readability Checks</h2>
+<ol>
+<li>Verify focal clarity and 2-4 word typography at mobile feed card scale.</li>
+<li>Keep faces and key words clear of the bottom-right duration overlay.</li>
+<li>Test outer edge separation against both YouTube Dark (#0F0F0F) and Light (#FFFFFF) feeds.</li>
+</ol>
+<h2>Live Feed Previewer</h2>
+<p>Inspect thumbnails across mobile, home, and sidebar feeds with the <a href="https://thumbaudit.com/youtube-thumbnail-preview">YouTube Thumbnail Preview Tool</a> at <a href="https://thumbaudit.com/">ThumbAudit</a>.</p>
+</article>
+</body>
+</html>

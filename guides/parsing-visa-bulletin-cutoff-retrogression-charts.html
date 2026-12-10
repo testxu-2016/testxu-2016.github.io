@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Parsing Monthly Visa Bulletin Cutoff Dates & Modeling Retrogression Time Series</title>
+<meta name="description" content="Normalizing priority-date cutoff tables, Current/Unavailable tokens, and non-monotonic queue retrogression in web timeline charts." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Parsing Monthly Visa Bulletin Cutoff Dates &amp; Modeling Retrogression Time Series</h1>
+<p>Visualizing historical US Visa Bulletin movement is far trickier than plotting a standard monotonic trend line: cutoff dates advance irregularly, stall for months, flip to <code>C</code> (Current) or <code>U</code> (Unavailable), and periodically retrogress backward by years.</p>
+<h2>Structured Priority-Date Normalization</h2>
+<p>Representing each monthly bulletin row as a typed union (ISO cutoff date, Current, or Unavailable) alongside explicit Final Action vs. Dates for Filing charts lets applicants inspect historical wait-time volatility clearly without misleading linear extrapolations.</p>
+<h2>Case Status &amp; Bulletin Tools</h2>
+<p>Track case receipt timelines and Visa Bulletin trends transparently at <a href="https://immigrationcasestatus.org/">Immigration Case Status</a>.</p>
+</article>
+</body>
+</html>

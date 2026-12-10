@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Temporal Consistency & Optical-Flow Guidance in Video Object & Overlay Removal</title>
+<meta name="description" content="Why frame-by-frame image inpainting flickers on video—and how temporal optical-flow propagation keeps moving backgrounds clean." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Temporal Consistency &amp; Optical-Flow Guidance in Video Object &amp; Overlay Removal</h1>
+<p>Running a standard 2D image inpainting model independently on each video frame creates distracting shimmering and ghosting whenever the camera pans or lighting shifts behind the masked region.</p>
+<h2>Optical-Flow Propagation Across Adjacent Frames</h2>
+<p>Tracking pixel motion vectors across neighboring frames allows video cleanup pipelines to borrow real background texture from unoccluded frames before blending seams—yielding far steadier footage across moving shots.</p>
+<h2>Online Video Cleanup Studio</h2>
+<p>Clean unwanted overlays, text boxes, and distracting objects from video clips directly in the browser at <a href="https://reelwipe.org/">ReelWipe</a>.</p>
+</article>
+</body>
+</html>

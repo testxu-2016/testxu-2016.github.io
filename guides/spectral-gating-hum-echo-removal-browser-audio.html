@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Spectral Noise Reduction, 50/60Hz Hum Filtering & Room Echo Cleanup in Web Audio</title>
+<meta name="description" content="Combining notch filters, spectral gating, and neural speech enhancement to clean podcast and voice recordings directly in the browser." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Spectral Noise Reduction, 50/60Hz Hum Filtering &amp; Room Echo Cleanup in Web Audio</h1>
+<p>Raw microphone recordings frequently suffer from three distinct artifacts: broadband HVAC hiss, 50/60Hz electrical mains hum with odd harmonics, and boxy room reverb tails.</p>
+<h2>Layered Cleanup Without Hollow Speech Artifacts</h2>
+<p>Applying narrow high-Q notch filters for mains hum before running neural speech-enhancement masks preserves natural vocal sibilance and avoids the metallic underwater artifacts caused by overly aggressive broadband noise gates.</p>
+<h2>Browser Voice Cleanup</h2>
+<p>Clean background noise, hum, and room echo online without installing desktop DAW plugins at <a href="https://denoiseonline.online/">DenoiseOnline</a>.</p>
+</article>
+</body>
+</html>

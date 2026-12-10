@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Zero-Upload Facial Landmark Geometry in Browser WebAssembly</title>
+<meta name="description" content="Computing roll-corrected face-shape ratios and symmetry locally on-device with WebAssembly and zero server image uploads." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Zero-Upload Facial Landmark Geometry in Browser WebAssembly</h1>
+<p>Privacy-first portrait analyzers do not need to upload user photos to remote inference servers. Running a 478-point facial mesh locally via WebAssembly and WebGL keeps every pixel strictly inside the browser canvas.</p>
+<h2>Dimensionless, Roll-Corrected Proportions</h2>
+<p>Rotating landmark coordinates by the inter-ocular angle and expressing forehead, cheekbone, jaw, and face-length measurements as dimensionless ratios removes camera-distance variance while explaining lens-foreshortening effects honestly.</p>
+<h2>Local Browser Analysis</h2>
+<p>Try zero-upload facial proportion analysis directly in the browser on <a href="https://facetrix.org/">Facetrix</a> and review the privacy architecture on the <a href="https://facetrix.org/about">Facetrix About Page</a>.</p>
+</article>
+</body>
+</html>

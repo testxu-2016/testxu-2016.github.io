@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Watertight Mesh Checks, Manifold Normals & STL/3MF Conversion for Photo-to-3D</title>
+<meta name="description" content="Validating non-manifold edges, inverted face normals, and real-world millimeter scaling before sending AI-generated 3D meshes to a slicer." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Watertight Mesh Checks, Manifold Normals &amp; STL/3MF Conversion for Photo-to-3D</h1>
+<p>AI-generated 3D meshes look great in a WebGL previewer, yet many fail immediately inside PrusaSlicer or Bambu Studio due to non-manifold edges, open boundary holes, inverted face normals, or arbitrary unitless scale.</p>
+<h2>Pre-Slicer Geometry &amp; Format Checks</h2>
+<p>Running client-side bounding-box inspection, manifold verification, and clean binary STL / 3MF / GLB conversion before download saves makers from failed print beds and broken slicer imports.</p>
+<h2>Browser Photo-to-3D &amp; Mesh Tools</h2>
+<p>Convert images into printable 3D models and inspect STL/3MF files directly in the browser at <a href="https://phototo3dmodel.online/">PhotoTo3DModel</a>.</p>
+</article>
+</body>
+</html>

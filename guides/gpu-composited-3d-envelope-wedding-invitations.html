@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GPU-Composited 3D Envelope Transitions & Mobile RSVP Flows for Digital Invitations</title>
+<meta name="description" content="Building smooth 60fps CSS 3D card reveals with prefers-reduced-motion fallbacks and accessible mobile RSVP forms." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>GPU-Composited 3D Envelope Transitions &amp; Mobile RSVP Flows for Digital Invitations</h1>
+<p>Interactive digital wedding invitations need to feel tactile on mid-range smartphones without triggering layout jank or dropping frames during envelope-flap reveals.</p>
+<h2>Transform-Only Animation &amp; Reduced-Motion Accessibility</h2>
+<p>Restricting 3D envelope folds to GPU-composited <code>transform</code> and <code>opacity</code> properties—paired with <code>backface-visibility: hidden</code> and a clean crossfade fallback under <code>prefers-reduced-motion: reduce</code>—keeps first-open interactions crisp across iOS Safari and Android Chrome.</p>
+<h2>Interactive Invitation Studio</h2>
+<p>Preview responsive animated invitation cards and guest RSVP workflows at <a href="https://digitalweddinginvitations.org/">Digital Wedding Invitations</a>.</p>
+</article>
+</body>
+</html>

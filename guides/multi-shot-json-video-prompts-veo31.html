@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Multi-Shot JSON Video Prompt Schemas for Nano Banana 3 & Veo 3.1</title>
+<meta name="description" content="How structured JSON storyboard schemas prevent camera, lens, and lighting drift across multi-shot AI video workflows." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2rem;font-size:1.3rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Multi-Shot JSON Video Prompt Schemas for Nano Banana 3, Gemini 4 Neon & Veo 3.1</h1>
+<p>Unstructured paragraph prompts break down as soon as a creator moves from a single 4-second clip to a coherent 3-to-6-shot story. Moving global visual invariants into a shared JSON prompt schema eliminates continuity drift before rendering.</p>
+<h2>Separating Global Style Constants From Per-Shot Motion</h2>
+<pre><code>{
+  "aspectRatio": "16:9",
+  "lens": "35mm anamorphic",
+  "lighting": "warm tungsten key with soft cyan rim",
+  "shots": [
+    { "id": 1, "durationSec": 4, "camera": "slow dolly-in", "action": "hands open sketchbook" }
+  ]
+}</code></pre>
+<h2>Dual Plain-Text &amp; JSON Export</h2>
+<p>Keeping one structured source of truth lets creators export clean plain-text prompts for browser video studios and validated JSON payloads for automated pipelines. Test live Text &amp; JSON recipes with the <a href="https://vidprompt.app/nano-banana-3-gemini-4-neon-video-prompt">Nano Banana 3 + Gemini 4 Neon Video Prompt Generator</a> on <a href="https://vidprompt.app/">VidPrompt</a>.</p>
+</article>
+</body>
+</html>

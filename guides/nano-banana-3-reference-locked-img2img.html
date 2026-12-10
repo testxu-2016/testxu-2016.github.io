@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reference-Locked Image-to-Image Workflows With Nano Banana 3</title>
+<meta name="description" content="How to preserve sketch geometry, camera perspective, and exact aspect ratios in multimodal Nano Banana 3 image-to-image pipelines." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Reference-Locked Image-to-Image Workflows With Nano Banana 3</h1>
+<p>Unlike text-to-image brainstorming, reference-guided image-to-image tools must keep an uploaded sketch, architectural elevation, or product silhouette locked while changing materials, lighting, and rendering medium.</p>
+<h2>1. Preprocessing &amp; Ratio Alignment</h2>
+<p>Normalize mobile EXIF rotation, flatten unexpected alpha channels cleanly, and snap output generation to the nearest native aspect ratio (1:1, 4:3, 3:4, 16:9, or 9:16) so <strong>Nano Banana 3</strong> preserves edge-to-edge alignment without border hallucinations.</p>
+<h2>2. Resilient Multi-Provider Routing</h2>
+<p>Wrap generation behind an ordered fallback chain (credits-first Vertex AI / Gemini proxy before secondary inference providers) so creative workflows remain fast and predictable under quota spikes.</p>
+<h2>Live Browser Studio</h2>
+<p>Test sketch-to-render and reference-locked transformations directly on the <a href="https://imagetoimage.online/nano-banana-3">Nano Banana 3 Image-to-Image Studio</a> at <a href="https://imagetoimage.online/">Image to Image Online</a>.</p>
+</article>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Browser Vocal Isolation, Multi-Stem Splitting & Musical Key/BPM Detection</title>
+<meta name="description" content="Combining spectrogram source separation with median inter-onset BPM tracking and chromagram musical key estimation in Web Audio apps." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Browser Vocal Isolation, Multi-Stem Splitting &amp; Musical Key/BPM Detection</h1>
+<p>Modern browser audio tools move well beyond center-channel phase cancellation by pairing time-frequency source separation masks with client-side Web Audio harmonic and tempo analysis.</p>
+<h2>Median Onset Intervals &amp; Chromagram Correlation</h2>
+<p>Computing tempo from median inter-onset intervals prevents double-time percussion fills from skewing BPM estimates, while mapping FFT bins onto a 12-bin chromagram matched against Krumhansl-Schmuckler profiles yields reliable major/minor key readouts.</p>
+<h2>Online Audio Suite</h2>
+<p>Test vocal extraction on <a href="https://vocalremoverhub.org/">VocalRemoverHub</a>, isolate drums/bass/vocals with the <a href="https://vocalremoverhub.org/stem-splitter">Stem Splitter</a>, and check harmonic compatibility in the <a href="https://vocalremoverhub.org/key-and-bpm-finder">Key and BPM Finder</a>.</p>
+</article>
+</body>
+</html>

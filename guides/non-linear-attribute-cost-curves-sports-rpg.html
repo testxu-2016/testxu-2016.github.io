@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Modeling Non-Linear Attribute Cost Curves in Sports RPG Builders</title>
+<meta name="description" content="Implementing piecewise attribute point budgets, cap-breaker thresholds, and badge requirement solvers in browser sports RPG character builders." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}pre{padding:14px;overflow-x:auto}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Modeling Non-Linear Attribute Cost Curves in Sports RPG Builders</h1>
+<p>Sports RPG character builders rely on tightly coupled constraints: raising one rating from 92 to 99 costs dramatically more builder budget than moving from 70 to 77, while height, weight, and wingspan dynamically clamp upper attribute caps.</p>
+<h2>Deterministic Constraint Solving &amp; Cap-Breaker Math</h2>
+<p>Encoding piecewise cost tables and dependency graphs directly in TypeScript lets players preview badge unlock breakpoints and cap-breaker upgrades (+2 to +8 per breaker) instantaneously without round-tripping to a backend server.</p>
+<h2>Interactive Build Planner</h2>
+<p>Test attribute budgets, badge thresholds, and cap-breaker scenarios live at <a href="https://2kbuilder.org/">2KBuilder</a>.</p>
+</article>
+</body>
+</html>

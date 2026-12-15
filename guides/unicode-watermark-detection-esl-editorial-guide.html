@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Unicode Watermark Detection and ESL Cadence Auditing: Editorial Pre-Publish Guide (2026)</title>
+<meta name="description" content="Unicode Watermark Detection and ESL Cadence Auditing: Editorial Pre-Publish Guide (2026) — technical guide and practical checklist." />
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:740px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111827}h1{font-size:1.85rem;line-height:1.25}h2{margin-top:1.9rem;font-size:1.28rem}code,pre{background:#f3f4f6;border-radius:6px;padding:2px 6px}a{color:#2563eb}nav{margin-bottom:24px;font-size:.92rem;color:#6b7280}</style>
+</head>
+<body>
+<nav><a href="/">← Engineering Guides Index</a></nav>
+<article>
+<h1>Unicode Watermark Detection and ESL Cadence Auditing: Editorial Pre-Publish Guide (2026)</h1>
+<p>Editorial teams, instructors, and technical writers routinely encounter false-positive flags when automated classifiers evaluate clean, formal prose—especially drafts authored by <a href="https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language" rel="noopener">ESL</a> writers or copy-pasted across web editors that inject invisible <a href="https://en.wikipedia.org/wiki/Unicode" rel="noopener">Unicode</a> characters.</p><h2>1. Separating Encoding Artifacts From Prose Style</h2><p>Before rewriting a single paragraph, inspect the raw UTF-8 byte stream for non-printing characters such as Zero-Width Space (<code>U+200B</code>), Narrow No-Break Space (<code>U+202F</code>), and Soft Hyphen (<code>U+00AD</code>). Normalizing these characters with the <a href="https://prosecheck.org/remove-ai-watermark-from-text">ProseCheck Unicode watermark cleaner</a> resolves copy-paste anomalies without touching your argument or citations.</p><h2>2. Sentence-Level Cadence &amp; Diff Auditing</h2><p>Rather than relying on an opaque whole-document score, run sentence-level inspection on the <a href="https://prosecheck.org/chatgpt-detector">ProseCheck ChatGPT Detector</a> and <a href="https://prosecheck.org/">ProseCheck AI text checker</a>. Look for consecutive uniform-length sentences and generic transitional fillers, then apply targeted word-level diff edits that preserve exact technical vocabulary and primary sources.</p><h2>3. Honest Scope Boundaries</h2><ul><li>Never treat a statistical probability percentage as standalone proof of authorship.</li><li>Combine transparent sentence diagnostics with revision history and source verification.</li><li>Audit final exports for hidden Unicode artifacts prior to CMS or journal submission.</li></ul>
+</article>
+</body>
+</html>
